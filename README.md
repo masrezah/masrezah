@@ -1,28 +1,100 @@
-# Halo, gua Fathan (Max) 👋
+<div align="center">
 
-Mahasiswa Teknik Informatika UNIDA Gontor. Fokus di **web full-stack** dan **machine learning**.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e293b&height=160&section=header&text=Fathan%20Rezah%20Ardhiansa&fontSize=40&fontColor=e2e8f0" alt="Fathan Rezah Ardhiansa" width="100%">
 
-## 🗂️ Gallery Project
+**Full-Stack Web Developer · Machine Learning Enthusiast**
 
-<details open>
-<summary><h3>🤖 Machine Learning & Data (7)</h3></summary>
+Membangun aplikasi yang tidak berhenti di notebook: dari data, model, sampai produk yang bisa dipakai.
 
-| Project | Isi |
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-111827?style=for-the-badge&logo=tensorflow&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-111827?style=for-the-badge&logo=nestjs&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-111827?style=for-the-badge&logo=kotlin&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111827?style=for-the-badge&logo=githubactions&logoColor=white)
+
+</div>
+
+## Apa yang bisa saya kerjakan
+
+- **Web app end-to-end:** antarmuka, API, dan database
+- **Machine learning terapan:** klasifikasi teks, analisis sentimen, klasifikasi citra
+- **Analisis data bisnis:** segmentasi pelanggan dan dashboard interaktif
+- **Aplikasi Android:** Kotlin dengan arsitektur yang rapi
+
+## ✦ Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Helpdesk AI](https://github.com/masrezah/helpdesk-ticket-classification)
+Menyortir tiket IT berbahasa Indonesia ke 5 kategori secara otomatis. **Akurasi 95,1%** pada data uji (dataset dengan augmentasi sintetis).
+
+<sub>Python · TF-IDF · MLP · LSTM</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [D'Las Review Insight](https://github.com/masrezah/D-Las_Lembah_Asri_sentiment_analysis)
+Mengubah ulasan wisata jadi insight sentimen lewat web app dan dashboard. **Akurasi holdout 87,9%**.
+
+<sub>Next.js · TypeScript · Naive Bayes</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Customer Segmentation](https://github.com/masrezah/Analisis-Bisnis-dan-Segmentasi-Pelanggan-E-Commerce-Brazil-Pendekatan-RFM)
+Memetakan **96 ribu pelanggan** e-commerce ke segmen RFM, lengkap dengan rekomendasi bisnis.
+
+<sub>Python · Pandas · Streamlit</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [JadwalKu](https://github.com/masrezah/JadwalKu-Android)
+Jadwal kuliah dengan pengingat otomatis yang tetap jalan **tanpa internet**.
+
+<sub>Kotlin · Room · MVVM · AlarmManager</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Vision: Transfer Learning](https://github.com/masrezah/project-cnn-vs-transfer-learning)
+Membandingkan CNN dari nol dengan MobileNetV2, yang mencapai **akurasi uji 99%** pada Cats vs Dogs.
+
+<sub>TensorFlow · Keras</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [WMS SaaS](https://github.com/masrezah/WMS-APP)
+Sistem manajemen gudang multi-tenant untuk inbound, stok, dan outbound. *Dalam pengembangan.*
+
+<sub>Next.js · NestJS · PostgreSQL</sub>
+
+</td>
+</tr>
+</table>
+
+## ✦ Gallery
+
+<details>
+<summary><b>Machine Learning & Data</b> &nbsp;·&nbsp; 3 project</summary>
+<br>
+
+| Project | Ringkasan |
 |---|---|
-| [**Klasifikasi Tiket Helpdesk TI**](https://github.com/masrezah/helpdesk-ticket-classification) | TF-IDF, Logistic Regression, MLP, LSTM |
-| [**D'Las Review Insight**](https://github.com/masrezah/D-Las_Lembah_Asri_sentiment_analysis) | Web analisis sentimen: Next.js + Naive Bayes |
 | [**Sentimen Ulasan Wisata D-LAS**](https://github.com/masrezah/Analisis-Sentimen-Ulasan-Wisata-D-LAS) | TF-IDF + Naive Bayes dengan oversampling |
-| [**CNN vs Transfer Learning**](https://github.com/masrezah/project-cnn-vs-transfer-learning) | Klasifikasi citra dengan TensorFlow |
 | [**Pengolahan Citra Digital**](https://github.com/masrezah/PCD) | Latihan operasi piksel dan OpenCV |
-| [**Segmentasi Pelanggan E-Commerce**](https://github.com/masrezah/Analisis-Bisnis-dan-Segmentasi-Pelanggan-E-Commerce-Brazil-Pendekatan-RFM) | Analisis RFM data Olist + dashboard Streamlit |
 | [**Analisis Data Toko**](https://github.com/masrezah/analisis_data_toko) | Dashboard penjualan interaktif |
 
 </details>
 
 <details>
-<summary><h3>⚙️ MLOps (3)</h3></summary>
+<summary><b>MLOps</b> &nbsp;·&nbsp; 3 project</summary>
+<br>
 
-| Project | Isi |
+| Project | Ringkasan |
 |---|---|
 | [**Workflow CI Housing**](https://github.com/masrezah/Workflow-CI-Housing) | CI training model dengan GitHub Actions + MLflow |
 | [**Eksperimen SML Housing**](https://github.com/masrezah/Eksperimen_SML_Housing) | Eksperimen dan otomatisasi preprocessing |
@@ -30,12 +102,12 @@ Mahasiswa Teknik Informatika UNIDA Gontor. Fokus di **web full-stack** dan **mac
 
 </details>
 
-<details open>
-<summary><h3>🌐 Web & Desktop (7)</h3></summary>
+<details>
+<summary><b>Web & Desktop</b> &nbsp;·&nbsp; 6 project</summary>
+<br>
 
-| Project | Isi |
+| Project | Ringkasan |
 |---|---|
-| [**WMS App**](https://github.com/masrezah/WMS-APP) | Warehouse Management System (backend NestJS) |
 | [**Travel App**](https://github.com/masrezah/TRAVEL-APP) | Aplikasi travel: Next.js + Prisma |
 | [**SR Travel**](https://github.com/masrezah/SR-TRAVEL) | Website travel: React |
 | [**Konsultasi**](https://github.com/masrezah/konsultasi) | Aplikasi Laravel |
@@ -46,19 +118,20 @@ Mahasiswa Teknik Informatika UNIDA Gontor. Fokus di **web full-stack** dan **mac
 </details>
 
 <details>
-<summary><h3>📱 Android (2)</h3></summary>
+<summary><b>Android</b> &nbsp;·&nbsp; 1 project</summary>
+<br>
 
-| Project | Isi |
+| Project | Ringkasan |
 |---|---|
-| [**JadwalKu**](https://github.com/masrezah/JadwalKu-Android) | Jadwal kuliah + pengingat: Kotlin, Room, MVVM |
 | [**Affirmations**](https://github.com/masrezah/Affirmations-App-Android) | Daftar scroll dengan Jetpack Compose |
 
 </details>
 
 <details>
-<summary><h3>🧪 Lab Android (tugas kuliah) (10)</h3></summary>
+<summary><b>Android Lab · tugas kuliah</b> &nbsp;·&nbsp; 10 project</summary>
+<br>
 
-| Project | Isi |
+| Project | Ringkasan |
 |---|---|
 | [**Lemonade**](https://github.com/masrezah/A1_432022611015_LemonadeApp) | Lemonade App |
 | [**Tip Time**](https://github.com/masrezah/A1_432022611015_TipTimeApp) | Kalkulator tip |
@@ -72,3 +145,5 @@ Mahasiswa Teknik Informatika UNIDA Gontor. Fokus di **web full-stack** dan **mac
 | [**UI Design**](https://github.com/masrezah/Tugas13_Android_UI_Design_432022611015) | Desain UI |
 
 </details>
+
+<div align="center"><sub>Teknik Informatika · UNIDA Gontor · Indonesia</sub></div>
