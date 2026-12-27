@@ -6,7 +6,7 @@
 
 Membangun aplikasi yang tidak berhenti di notebook: dari data, model, sampai produk yang bisa dipakai.
 
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-111827?style=for-the-badge&logo=tensorflow&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-111827?style=for-the-badge&logo=nestjs&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-111827?style=for-the-badge&logo=kotlin&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111827?style=for-the-badge&logo=githubactions&logoColor=white)
+`Python` &nbsp; `TensorFlow` &nbsp; `Next.js` &nbsp; `TypeScript` &nbsp; `NestJS` &nbsp; `Kotlin` &nbsp; `PostgreSQL` &nbsp; `GitHub Actions`
 
 </div>
 
